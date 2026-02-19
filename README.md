@@ -1,0 +1,1 @@
+# Etkinlik-Ka-d-1
